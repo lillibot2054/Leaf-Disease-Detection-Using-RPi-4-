@@ -13,6 +13,7 @@ from flask import Flask, Response, jsonify, request, send_from_directory
 # CONFIGURATION
 # ============================================================
 
+
 BASE_DIR = "/home/lillibot/Leaf Disease"
 
 MODEL_PATH = os.path.join(
